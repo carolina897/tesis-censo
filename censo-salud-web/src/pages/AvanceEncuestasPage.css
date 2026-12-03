@@ -1,0 +1,212 @@
+.avance-container {
+  padding: 2rem;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.avance-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 2rem;
+}
+
+.avance-header img {
+  width: 60px;
+  height: 60px;
+}
+
+.avance-header h2 {
+  font-size: 1.6rem;
+  margin: 0;
+  color: #1e293b;
+}
+
+.btn-volver {
+  background-color: #3b82f6;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-volver:hover {
+  background-color: #2563eb;
+}
+
+.filtros-avance {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.filtros-avance select,
+.filtros-avance button {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  min-width: 200px;
+  height: 40px;
+}
+
+.filtros-avance button {
+  background-color: #10b981;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtros-avance button:hover {
+  background-color: #059669;
+}
+
+.mensaje-error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.tabla-avance {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+.tabla-avance table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-avance th,
+.tabla-avance td {
+  border: 1px solid #e5e7eb;
+  padding: 0.8rem;
+  text-align: center;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.tabla-avance th {
+  background-color: #f3f4f6;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.tabla-avance td span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+}
+
+/* ---------------- Encuestadores ---------------- */
+.encuestadores-section {
+  margin-top: 3rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.encuestadores-section h3 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #1e293b;
+}
+
+.filtros-encuestadores {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.filtros-encuestadores input,
+.filtros-encuestadores select,
+.filtros-encuestadores button {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  min-width: 180px;
+  height: 40px;
+}
+
+.filtros-encuestadores button {
+  background-color: #6366f1;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtros-encuestadores button:hover {
+  background-color: #4f46e5;
+}
+
+/* ---------------- Detalle de Encuestas ---------------- */
+.tabla-detalle {
+  max-width: 1000px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+.tabla-detalle h4 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+.tabla-detalle table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-detalle th,
+.tabla-detalle td {
+  padding: 0.9rem;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.95rem;
+}
+
+.tabla-detalle th {
+  background-color: #f3f4f6;
+  font-weight: bold;
+  color: #374151;
+  text-transform: uppercase;
+}
+
+.tabla-detalle .fila-par {
+  background-color: #ffffff;
+}
+
+.tabla-detalle .fila-impar {
+  background-color: #f9fafb;
+}
+
+.tabla-detalle tr:hover {
+  background-color: #eef2ff;
+  transition: background-color 0.2s ease-in-out;
+}
