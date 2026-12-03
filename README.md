@@ -34,13 +34,6 @@ Módulos: alimentación y nutrición, vacunación, tamizaje visual, salud oral, 
 - `censo-salud-web`: plataforma web
 - `backend-censo-nuevo`: servidor
 
-## Cómo probarlo
-
-1. Crea una base de datos PostgreSQL. Las tablas no están incluidas.
-2. Servidor: copia `.env.example` como `.env`, completa los datos y ejecuta `npm install` y `node server.js`.
-3. Web: ejecuta `npm install` y `npm run dev`.
-4. Móvil: ejecuta `flutter create .`, `flutter pub get` y `flutter run`.
-
 ## Autora
 
 Michelle Silva · [LinkedIn](https://www.linkedin.com/in/michelle-silva-70b902284)
