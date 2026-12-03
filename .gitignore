@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+.dart_tool/
+.gradle/
+.cxx/
+.idea/
+local.properties
+.env
+*.xlsx
+*.rar
+*.jks
+*.keystore
